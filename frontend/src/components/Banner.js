@@ -77,7 +77,7 @@ const Banner = () => {
                 </button>
 
                 <a
-                  href="https://drive.google.com/file/d/1a6W7J41Jb16jb3ikFZPL_f1HEUOgNooD/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1KsZvCjPoYmuSWlVDHCHT_4teymad6o8D/view?usp=sharing"
                   className="border-2 border-teal-500  text-teal-500 hover:text-white flex items-center gap-2 rounded-full px-3 hover:px-6 py-1 hover:bg-gradient-to-tr from-teal-600 hover: duration-300"
                   target="_blank"
                   rel="noreferrer"
