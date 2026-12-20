@@ -63,8 +63,8 @@ const Banner = () => {
               </p>
 
               <p className="mb-8 max-w-lg mx-auto lg:mx-0 text-[14px] lg:text-[20px] ">
-                I am skilled in building complete web applications, from backend
-                to frontend.
+                2.5+ years of building web and mobile apps, from backend to
+                screen.
                 <br />
               </p>
 
